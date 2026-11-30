@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ReliefLink — Privacy-first flood-relief coordination (demo)</title>
+  <meta name="description" content="Interactive demo of ReliefLink, a privacy-first flood-relief coordination platform designed to pass GDPR, draft PDPB, PECA 2016 and IEEE/ACM ethics filters." />
+  <!-- Privacy by design: no third-party fonts, analytics, CDNs or trackers. Everything is served from this origin. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+  <meta name="referrer" content="no-referrer" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230f766e'/%3E%3Cpath d='M16 6c4 5 7 8.6 7 12.3A7 7 0 0 1 9 18.3C9 14.6 12 11 16 6z' fill='%23fff'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="app" aria-live="polite">
+    <div class="boot">
+      <div class="boot-drop"></div>
+      <p>Generating encryption keys…</p>
+    </div>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast-root" role="status"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
